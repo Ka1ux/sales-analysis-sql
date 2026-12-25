@@ -6,7 +6,6 @@ Projeto de **Análise de Dados**: exploração de 20.000 pedidos de um e-commerc
 respondendo perguntas de negócio com **Python** e **SQL**, e gerando um mini
 dashboard de gráficos.
 
-> Vaga alvo: **Analista de Dados Júnior**
 
 ## 🎯 Objetivo
 Transformar dados brutos de vendas em respostas úteis: onde está a receita, quais
